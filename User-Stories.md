@@ -1,10 +1,16 @@
 # Users 
 ## Sign up
+* As an unregistered and unauthorized user, I want to be able to sign up for the website via sign-up form.
+> * When on the signup page:
+> > *  I want to be able to provide valid information on the form
 
 ## Log in
+* As a registered user, I want to be able to log in to the website on the login form
+> * I want to be able to log in into the website when I provide valid credentials
 
 ## Demo User
-
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on the login page that allow  me to visit the site as a guest
+> * When I'm on the page I can click on the Demo User button to log me in and allow me access as a normal user without the need to sign up
 
 # Business
 
