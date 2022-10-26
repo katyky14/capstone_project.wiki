@@ -17,11 +17,11 @@
 
 # Bonus Feature
 * Search filters
-* Map
+* Profile for users
 
 # Future Feature
 * AWS implementation for uploading images for businesses
-* Google maps implementation
+* Google maps implementation - MAPS
 * Profile for users
 * Friends
 * Mark reviews funny, cool, useful, etc
