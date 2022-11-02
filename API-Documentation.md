@@ -1,33 +1,80 @@
 
 ### Log in User
 
+Log in a current user with valid credentials
+
 > * Request
-> > * Post
-> > * URL: /api/session
-> > * Headers: Content-Type: application/json
-> > * Body:
+> > * Method: Post
+> > * URL: /api/login
 
-> * Successful Response
-> > * Headers:
-> > * Content-Type: application/json
+### Sign up a user
 
-> * Error Response: Invalid Credentials
-> > * Headers: Content-Type: application/json
+Creates new user with all the require information
 
-
-## Business
+> * Request
+> > * Method: Post
+> > * URL: /api/signup
 
 ### Get all business
 
-> * Request
-> > * URL: /api/business or restaurants
-> > * Methods: GET
-> > * Body: none
-> * Successful Response
-> > * Headers: Content-type: application/json
-> > * Body: `{ 
-Business [ { 
-id, owner_id, address, city, state, country, description, title/name, price, image_url ]}`
+Return all businesses 
 
+> * Request
+> > * Methods: GET
+> > * URL: /api/business 
+
+### Get all business owned by the current user
+
+> * Require authentication
+> * Request
+> > * Methods: GET
+> > * URL: /api/business/current
+
+### Get details of a business by id
+
+> * Request
+> > * Methods: GET
+> > * URL: /api/business/:business_id
+
+### Create a business
+
+> * Require authentication
+> * Request
+> > * Methods: POST
+> > * URL: /api/business
+
+### Edit a business
+
+> * Require authentication
+> * Request
+> > * Methods: PUT
+> > * URL: /api/business/:business_id
+
+### Delete a business
+
+> * Require authentication
+> * Request
+> > * Methods: DELETE
+> > * URL: /api/business/:business_id
+
+### Get all reviews by business id
+
+> * Request
+> > * Methods: GET
+> > * URL: /api/business/:business_id/reviews
+
+### Edit a review
+
+> * Require authentication
+> * Request
+> > * Methods: PUT
+> > * URL: /api/reviews/:reviews_id
+
+### Delete a review
+
+> * Require authentication
+> * Request
+> > * Methods: DELETE
+> > * URL: /api/reviews/:reviews_id
 
 
